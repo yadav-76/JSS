@@ -46,7 +46,7 @@ export const slidesData = [
         id: 3,
         type: "stats", 
         title: "Introduction to JSS Hospital",
-        subtitle: "Tertiary-care teaching hospital within India’s US$ 372 billion market.",
+        subtitle: "Tertiary-care teaching hospital.",
         theme: "linear-gradient(135deg, #1e3c72 0%, #2a5298 100%)",
         
         dualRole: {
@@ -57,8 +57,7 @@ export const slidesData = [
         stats: [
             { label: "Total Capacity", value: 1800, suffix: " Beds", icon: "🏥" },
             { label: "Critical Care", value: 260, suffix: " Beds", icon: "🚑" },
-            { label: "Departments", value: 30, suffix: "+", icon: "🩺" },
-            { label: "Market Size", value: 372, suffix: " Bn ($)", icon: "🌏" }
+            { label: "Departments", value: 30, suffix: "+", icon: "🩺" }
         ]
     },
     // src/models/slides.js
@@ -574,6 +573,7 @@ export const slidesData = [
 
         finalMessage: "THANK YOU"
     }
+
 
 
 
